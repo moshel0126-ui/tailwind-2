@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+    <script
+      src="https://kit.fontawesome.com/f64c9e6619.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <!-- The section -->
+    <section class="grid grid-cols-5 grid-rows-[150px_1fr] min-h-screen">
+      <aside class="col-span-1 row-span-4 bg-blue-500">
+        <!-- first div -->
+        <div class="flex gap-2 my-10 ml-4 items-center">
+          <i class="fa-brands fa-microsoft text-white text-2xl"></i>
+          <h3 class="text-white font-bold">Dashboard</h3>
+        </div>
+        <!-- second div -->
+        <div class="flex flex-col gap-6 mt-10 mb-20 ml-4">
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-house"></i><a href="#">Home</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-user"></i><a href="#">Profile</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-regular fa-envelope"></i><a href="#">Message</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-regular fa-clock"></i><a href="#">History</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-book"></i><a href="#">Tasks</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-users"></i><a href="#">Community</a>
+          </div>
+        </div>
+        <!-- third div -->
+        <div class="flex flex-col gap-5 mt-10 mb-20 ml-4">
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-gear"></i><a href="#">Settings</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-regular fa-circle-question"></i><a href="#">Support</a>
+          </div>
+          <div class="flex gap-2 items-center text-white font-bold">
+            <i class="fa-solid fa-shield"></i><a href="#">Privacy</a>
+          </div>
+        </div>
+      </aside>
+      <header class="col-span-4 bg-white">
+        <!-- section 1 -->
+        <section class="border flex justify-around w-9/10 mx-auto my-4">
+          <div class="w-3/5 flex items-center gap-3">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" class="bg-gray-200 w-3/4 p-2 rounded-lg" />
+          </div>
+
+          <div class="flex justify-end w-3/10 items-center gap-2 text-center">
+            <i class="fa-regular fa-bell"></i>
+            <img src="/img/beautiful.jpg" class="w-12 h-12 rounded-full" />
+            <h4>Morgan City</h4>
+          </div>
+        </section>
+        <!-- secrtion 2 -->
+        <section class="flex items-center justify-around w-9/10 mx-auto my-2">
+          <!-- 2nd section 1st div -->
+          <div class="border w-3/5 flex items-center gap-3">
+            <img src="/img/beautiful.jpg" class="w-12 h-12 rounded-full" />
+            <div>
+              <p>Hi,there</p>
+              <h4>Morgan Oakly(@morgan)</h4>
+            </div>
+          </div>
+          <!-- 2nd section 2nd div -->
+          <div>
+            <button
+              class="bg-blue-500 w-20 p-1 text-sm text-white rounded-xl font-bold"
+            >
+              New
+            </button>
+            <button
+              class="bg-blue-500 w-20 p-1 text-sm text-white rounded-xl font-bold"
+            >
+              Upload
+            </button>
+            <button
+              class="bg-blue-500 w-20 p-1 text-sm text-white rounded-xl font-bold"
+            >
+              Share
+            </button>
+          </div>
+        </section>
+      </header>
+      <main class="col-span-4 row-span-3 bg-gray-300"></main>
+    </section>
+  </body>
+</html>
